@@ -22,6 +22,29 @@ Previously, I graduated from [SUTD](https://www.sutd.edu.sg), and was working as
 <tbody>
     <tr>
         <td style="padding:16px;width:20%;vertical-align:middle">
+            <img src="/assets/images/gwj/rep_image.png">
+        </td>
+        <td style="padding:8px;width:80%;vertical-align:middle">
+            <span style="font-size:14px;font-weight:bold">Generative Whimsy Jigsaws</span>
+            <br>
+            <strong>Jeremy Chew</strong>,
+            <a href="https://kenji-tojo.github.io/">Kenji Tojo</a>,
+            <a href="https://cgenglab.github.io/en/authors/admin/">Nobuyuki Umetani</a>,
+            <a href="https://berndbickel.com/">Bernd Bickel</a>,
+            <br>
+            <em>SIGGRAPH Asia</em>, 2026 (Conference Track)
+            <br>
+            <a href="https://cdl.ethz.ch/publications/generative-whimsy-jigsaws/">project page</a>
+            /
+            <a href="https://cdl.ethz.ch/wp-content/uploads/2026/10/main-1.pdf">paper (author version)</a>
+            <p></p>
+            <p>
+            Create jigsaw puzzles where both the overall shape and the pieces follow a given prompt!
+            </p>
+        </td>
+    </tr>
+    <tr>
+        <td style="padding:16px;width:20%;vertical-align:middle">
             <img src="/assets/images/acoustic-reliefs/office.png">
         </td>
         <td style="padding:8px;width:80%;vertical-align:middle">
