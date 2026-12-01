@@ -34,7 +34,9 @@ Previously, I graduated from [SUTD](https://www.sutd.edu.sg), and was working as
             <br>
             <em>SIGGRAPH Asia</em>, 2026 (Conference Track)
             <br>
-            <a href="https://cdl.ethz.ch/publications/generative-whimsy-jigsaws/">project page</a>
+            <a href="https://mickey1356.github.io/gwj/">project page</a>
+            /
+            <a href="https://cdl.ethz.ch/publications/generative-whimsy-jigsaws/">group page</a>
             /
             <a href="https://cdl.ethz.ch/wp-content/uploads/2026/10/main-1.pdf">paper (author version)</a>
             <p></p>
